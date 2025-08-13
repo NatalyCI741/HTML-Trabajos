@@ -1,0 +1,105 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fffefe;
+}
+
+.header {
+    background-color: #fffdfd;
+    text-align: center;
+    padding: 10px 0;
+}
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 20px auto;
+    background-color: rgb(164, 59, 10);
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+header {
+    background-color: #333;
+    color: rgb(252, 255, 254);
+    padding: 20px;
+    position: relative;
+}
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    font-size: 36px;
+    font-weight: bold;
+}
+.slogan {
+    font-size: 10px;
+}
+.world-map {
+    font-size: 24px;
+}
+.services {
+    background-color: #caa607f9;
+    display: flex;
+    justify-content: space-around;
+    padding: 20px 0;
+}
+.services div {
+    font-weight: bold;
+	text-decoration: none;
+	font-family: Gotham, "Helvetica Neue", Helvetica, Arial, "sans-serif";
+}
+
+.main-content {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+.login, .product, .transactions {
+    flex: 1 1 calc(33.333% - 40px);
+    margin: 10px;
+    background-color: #db7b9d;
+    padding: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.login input, .login select {
+    width: 93%;
+    margin-bottom: 10px;
+    padding: 10px;
+    width: 100%;
+    box-sizing: border-box;
+}
+    
+.login button {
+    background-color: #d8f405;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    cursor: pointer;
+    width: 100%;
+    box-sizing: border-box;
+    
+}
+.product img {
+    max-width: 40%;
+    height: auto;
+    padding: 10px;
+}
+.product h3, .transactions h3 {
+    margin-top: 10;
+}
+.transactions ul {
+    list-style-type: none;
+    padding: 0;
+}
+.transactions ul li {
+    margin-bottom: 5px;
+}
+footer {
+    background-color:#caa607f9;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 12px;
+}
